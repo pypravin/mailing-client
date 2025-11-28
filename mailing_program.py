@@ -26,12 +26,12 @@ server.login(EMAIL_ADDRESS, EMAIL_PASSWORD)
 
 msg = MIMEMultipart()
 msg['From'] = EMAIL_ADDRESS
-msg['To'] = 'pravingyawali78@gmail.com'
+msg['To'] = 'testmail@gmail.com'
 msg['Subject'] = "Test Email from Python"
 
 body = "This is a test email sent from a Python script!"
 msg.attach(MIMEText(body,'plain'))
 
-server.sendmail(EMAIL_ADDRESS,'pravingyawali78@gmail.com', msg.as_string())
+server.sendmail(EMAIL_ADDRESS,'testmail@gmail.com', msg.as_string())
 server.quit()
 print("Email sent successfully!")
